@@ -239,11 +239,11 @@
         <div class="flow">
           <div class="node"><div class="ic">☀️</div><div class="nm">光伏阵列</div></div>
           <div class="link"><i></i></div>
-          <div class="node"><div class="ic">🔋</div><div class="nm">储能电池</div></div>
-          <div class="link"><i></i></div>
           <div class="node"><div class="ic">🏭</div><div class="nm">电网负荷</div></div>
+          <div class="link"><i></i></div>
+          <div class="node"><div class="ic">🔋</div><div class="nm">储能电池</div></div>
         </div>
-        <div class="flowval" id="flowval">实时潮流：光伏 → 储能 → 电网　18.6 MW</div>
+        <div class="flowval" id="flowval">实时潮流：光伏 → 电网 ↔ 储能　18.6 MW</div>
 
         <div class="section-title">24h 功率曲线 / Power Curve</div>
         <div class="chart" id="chart"></div>
@@ -255,7 +255,7 @@
       </div>
     </div>
 
-    <div class="foot">盐清步凤储能电站 · 智能运维中心　|　数据为演示动效，非真实采集值</div>
+    <div class="foot">盐清步凤储能电站 · 智能运维中心</div>
   </div>
 
   <script src="https://lf-lite-trae.toscdn.com/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
